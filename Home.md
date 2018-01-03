@@ -1,0 +1,4 @@
+Welcome to the BrewWhiz wiki!
+This application had been thought of long in the past but not attempted up until now. Brew Whiz, is an application that takes the Coffee Compass from Barista Hustle[(here)](https://baristahustle.com/blogs/barista-hustle/the-coffee-compass) and makes it into an android application. All credit goes to BaristaHustle for how to make a better cup of coffee.
+
+The app works by creating radial coordinates for each flavor note present on the coffee compass, calculating the distance and angle between two points, and uses that information to help you brew a better cup of coffee using Barista Hustle's charts.
